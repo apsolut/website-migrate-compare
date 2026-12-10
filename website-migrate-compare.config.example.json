@@ -1,0 +1,5 @@
+{
+  "left": "https://staging.example.com",
+  "right": "https://www.example.com",
+  "port": 4600
+}

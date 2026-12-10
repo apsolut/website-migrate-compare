@@ -1,0 +1,13 @@
+{
+  "name": "website-migrate-compare",
+  "version": "0.1.0",
+  "description": "Compare two websites after a migration: two sites in one window, scrolling and clicking together; other devices can follow.",
+  "private": true,
+  "type": "module",
+  "bin": {"website-migrate-compare": "website-migrate-compare.mjs"},
+  "scripts": {
+    "start": "node --use-system-ca website-migrate-compare.mjs",
+    "test": "node --test website-migrate-compare.test.mjs"
+  },
+  "engines": {"node": ">=22"}
+}

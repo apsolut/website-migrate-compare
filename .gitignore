@@ -1,0 +1,10 @@
+node_modules/
+website-migrate-compare.config.json
+website-migrate-compare.map.json
+website-migrate-compare.map.csv
+website-migrate-compare.review.json
+screenshots/
+.commandcode/
+.claude/
+.apsolut/
+.apsolut-agents/
